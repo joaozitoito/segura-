@@ -1,0 +1,12 @@
+{
+  "name": "segura-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "fake": "node index.js --fake"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.5.0"
+  }
+}
